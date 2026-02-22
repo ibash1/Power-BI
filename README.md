@@ -88,7 +88,6 @@ These insights help illustrate the realities of working in data and the expectat
 │     └── dashboard_preview.png
 
 
-
 🛠️ How to Use
 - Download the .pbix file
 - Open it in Power BI Desktop
@@ -97,9 +96,8 @@ These insights help illustrate the realities of working in data and the expectat
 
 📸 Dashboard Preview
 (Insert your screenshot here)
-![Dashboard Preview](Power-BI/Dashboard Preview.png)
+[![Dashboard Preview](Power-BI/Dashboard%20Preview.png)](Power-BI/Dashboard%20Preview.png)
 
-/Dashboard Preview.png
 🎯 Skills Demonstrated
 - Data cleaning & transformation
 - Data modelling (Star Schema)
