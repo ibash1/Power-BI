@@ -96,7 +96,7 @@ These insights help illustrate the realities of working in data and the expectat
 
 📸 Dashboard Preview
 (Insert your screenshot here)
-[![Dashboard Preview](Power-BI/Dashboard%20Preview.png)](Power-BI/Dashboard%20Preview.png)
+[![Dashboard Preview](https://github.com/ibash1/Power-BI/blob/main/Dashboard%20Preview.png)](https://github.com/ibash1/Power-BI/blob/main/Dashboard%20Preview.png)
 
 🎯 Skills Demonstrated
 - Data cleaning & transformation
